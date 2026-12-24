@@ -1,0 +1,7 @@
+{
+  "name": "vice-archive",
+  "productName": "罪城档案",
+  "version": "2.0.0",
+  "description": "罪城档案 · GTA 6 全方位中文存档修改与备份还原工具",
+  "main": "main.cjs"
+}

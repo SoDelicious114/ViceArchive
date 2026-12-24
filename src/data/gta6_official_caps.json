@@ -1,0 +1,2289 @@
+{
+  "currencyCashSlotCaps": {
+    "0xce548cf5": -1,
+    "0x5a709045": 5000,
+    "0x006854cf": 15000,
+    "0x81cc2559": 85000,
+    "0x9e5f7b71": 400000,
+    "0x33aff5cf": 1500000,
+    "0x3f3827b5": 100000,
+    "0x8cb0ee3f": -1,
+    "0x89b0cc4e": -1,
+    "0x5eb6df7c": 10000,
+    "0xf8248dc6": 20000,
+    "0x294d4374": 30000,
+    "0x9db6ea77": 50000,
+    "0xbf05c3c8": 450000,
+    "0x937a1270": 5000,
+    "0xdb7e8e1c": 100000,
+    "0x3cff7c31": 5000000,
+    "0x3afc3978": 1000000,
+    "0x153116ce": 4000000,
+    "0x45e7f673": 45000,
+    "0x8d339a67": 500000,
+    "0x5ccc9f66": 1500000,
+    "0x788d0627": 95000,
+    "0xa4373f43": 400000
+  },
+  "financialChains": [
+    {
+      "chainKey": "0x0688e352",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x846ae545",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0xfe9710ed",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x07ac5618",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x03a8c82a",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x1fae1f1c",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x0d5a84a7",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x01c675fb",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x39a4ca32",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xfb904456",
+          "slot": "0x1142580e"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x0e259164",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xfc1a7563",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x0eb7e44e",
+      "chainName": "",
+      "leafCap": 400000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x3cc125de",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xa61b8949",
+          "slot": "0xa4373f43"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x0ec7c826",
+      "chainName": "",
+      "leafCap": 85000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x33894998",
+          "slot": "0x81cc2559"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x1926c8c5",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x1bc8da6f",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x197725fc",
+      "chainName": "",
+      "leafCap": 10000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x21e5fead",
+          "slot": "0x5eb6df7c"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x1a69b511",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x3a65e599",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0xbd18c60d",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x1c8b2308",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x01c675fb",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x39a4ca32",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xfb904456",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x226401e5",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x23118d01",
+      "chainName": "",
+      "leafCap": 1000000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x3cc125de",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x88e64edf",
+          "slot": "0x3afc3978"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x2bc33286",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x11d299e8",
+          "slot": "0x8cb0ee3f"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x2c30d3f5",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x6b73f22b",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0xfb720888",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x31521496",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x330003d6",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x72254fb4",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x6dbb8edf",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0x87d55cde",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x33b7e138",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x10cbefec",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x33d93b8c",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x34bd2010",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x72151ac3",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x34f499c1",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x6785fcb1",
+          "slot": "0x0f143b1f"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x3cc125de",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x3cc125de",
+          "slot": "0x58dd14da"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x4133a03d",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x72254fb4",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x6dbb8edf",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0x87d55cde",
+          "slot": "0x1142580e"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x4551d181",
+      "chainName": "",
+      "leafCap": 500000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x3cc125de",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x6ab81283",
+          "slot": "0x8d339a67"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x4a6c2adf",
+      "chainName": "",
+      "leafCap": 1500000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xdb44180c",
+          "slot": "0x33aff5cf"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x4c123974",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x4b6dc92f",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0xfe11e285",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x4ce4c6b6",
+      "chainName": "",
+      "leafCap": 30000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x48e6d5c4",
+          "slot": "0x294d4374"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x4f8d1910",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0xd11302f8",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x7b8b2cca",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x5999eee6",
+      "chainName": "",
+      "leafCap": 20000,
+      "steps": [
+        {
+          "item": "0x4f31c2d3",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x7b78a969",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xed7f9a66",
+          "slot": "0xf8248dc6"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x5c523d49",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0xbb1c2bf6",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x30824fc9",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0x87d55cde",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x62d95dfa",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0xa5e222d4",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x66070d76",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x690be395",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x7223969a",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x8c8d5df7",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x6ecea9de",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x6ecea9de",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x726bef1d",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x809f0363",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x750f1b0e",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x4f31c2d3",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x7b78a969",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x7c2fba93",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x79f14e54",
+      "chainName": "",
+      "leafCap": 100000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x82b8aee0",
+          "slot": "0x3f3827b5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x7b78a969",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x4f31c2d3",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x7b78a969",
+          "slot": "0x58dd14da"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x84747511",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x6a1e2fa5",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x7af61c90",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x879fbd11",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x3bb3ec12",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0xac1c7a46",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x8810f839",
+      "chainName": "",
+      "leafCap": 20000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xf03af3b9",
+          "slot": "0xf8248dc6"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x8cef4ffb",
+      "chainName": "",
+      "leafCap": 15000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x26457c8e",
+          "slot": "0x006854cf"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x8f58e996",
+      "chainName": "",
+      "leafCap": 450000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x095ddb79",
+          "slot": "0x0f143b1f"
+        },
+        {
+          "item": "0x34f499c1",
+          "slot": "0xbf05c3c8"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x94b5417e",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x25797657",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x204cfc5a",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x98f38a21",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x54b80379",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x1c1b96ff",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0x9d5d3556",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x3ce76600",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0xeaaf1456",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xa1320944",
+      "chainName": "",
+      "leafCap": 95000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x3cc125de",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xb84a2da6",
+          "slot": "0x788d0627"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xa605d0af",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0xbb1c2bf6",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x30824fc9",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0x87d55cde",
+          "slot": "0x1142580e"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xa7bce98f",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xae40c261",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x1d2920c4",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x3e3e4b9b",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xb3afcaa5",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x242f09fb",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0xf8639559",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xb5c5bf6b",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x82398b06",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x25f58e12",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xb705c6de",
+      "chainName": "",
+      "leafCap": 50000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xf18f47a8",
+          "slot": "0x9db6ea77"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xba456653",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x5f5294a6",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x2b19af29",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xc82efa51",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x01c675fb",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x39a4ca32",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xfb904456",
+          "slot": "0xa772847c"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xcf763a53",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0xba1ca319",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0xf28b5966",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xd59b9e42",
+      "chainName": "",
+      "leafCap": 10000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xe414830b",
+          "slot": "0x5eb6df7c"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xd9f0073e",
+      "chainName": "",
+      "leafCap": 5000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xd087f6e2",
+          "slot": "0x5a709045"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xdf511827",
+      "chainName": "",
+      "leafCap": 50000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x095ddb79",
+          "slot": "0x9db6ea77"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xe38c4d38",
+      "chainName": "",
+      "leafCap": 5000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x2a9493cc",
+          "slot": "0x937a1270"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xe738417b",
+      "chainName": "",
+      "leafCap": 10000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x11085cf2",
+          "slot": "0x5eb6df7c"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xe8b7d544",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0xe99f1e83"
+        },
+        {
+          "item": "0x4035403b",
+          "slot": "0x8d67a626"
+        },
+        {
+          "item": "0x2e05a8a7",
+          "slot": "0x48c26615"
+        },
+        {
+          "item": "0xb614395b",
+          "slot": "0x2255fa35"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xea78db9b",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xf8a15633",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xf69591c2",
+      "chainName": "",
+      "leafCap": -1,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0xb26ad4a1",
+          "slot": "0xce548cf5"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xf6c12661",
+      "chainName": "",
+      "leafCap": 400000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x33d93b8c",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0x00fc0216",
+          "slot": "0x9e5f7b71"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xf6dbcad8",
+      "chainName": "",
+      "leafCap": null,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0x7802a00f"
+        },
+        {
+          "item": "0xbad2e902",
+          "slot": "0x58dd14da"
+        }
+      ]
+    },
+    {
+      "chainKey": "0xfa1e3b1b",
+      "chainName": "",
+      "leafCap": 5000,
+      "steps": [
+        {
+          "item": "0x48c58e62",
+          "slot": "0xc83ae766"
+        },
+        {
+          "item": "0x3cc125de",
+          "slot": "0x58dd14da"
+        },
+        {
+          "item": "0xcfefdcf1",
+          "slot": "0x937a1270"
+        }
+      ]
+    }
+  ],
+  "itemSlotCaps": {
+    "0x0043fa87": {
+      "0xd7e2d44a": 1
+    },
+    "0x00829e1b": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x016f1802": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x02874ce7": {
+      "0xc4de1c03": 3,
+      "0x33dc9c19": 3
+    },
+    "0x03b11851": {
+      "0xb0117842": 8,
+      "0xd7e2d44a": 0
+    },
+    "0x06210773": {
+      "0xdfb35a06": 10,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0x07152eae": {
+      "0xd7e2d44a": 1
+    },
+    "0x083e46a4": {
+      "0xd140c7b7": 0,
+      "0xd7e2d44a": 3
+    },
+    "0x084e4017": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x08c43c79": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x09b0ec87": {
+      "0xd7e2d44a": 1
+    },
+    "0x0c464432": {
+      "0xd7e2d44a": 1
+    },
+    "0x0c6e5db4": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1,
+      "0x086f81e5": 0
+    },
+    "0x0d05319f": {
+      "0xb0117842": 300
+    },
+    "0x0e4a22cd": {
+      "0xd7e2d44a": 0
+    },
+    "0x0e75d177": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x0fbfda6f": {
+      "0xb0117842": 200,
+      "0xd7e2d44a": 0
+    },
+    "0x0fd29421": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x11b52f05": {
+      "0xdfb35a06": 3,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0x11b6ea1e": {
+      "0xdfb35a06": 10
+    },
+    "0x140fb29a": {
+      "0xd7e2d44a": 0
+    },
+    "0x1447376b": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x145128d1": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x171f0cf9": {
+      "0xd7e2d44a": 0,
+      "0xb0117842": 6
+    },
+    "0x188e09f9": {
+      "0xd7e2d44a": 0
+    },
+    "0x1b00d542": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0x1b91fbfb": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1,
+      "0x086f81e5": 0
+    },
+    "0x1bfbee46": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x1e04e7af": {
+      "0xd7e2d44a": 1
+    },
+    "0x1fdc5aef": {
+      "0xb0b67f6b": 1
+    },
+    "0x20b875fc": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x2144350e": {
+      "0xd7e2d44a": 0,
+      "0xb0117842": 5
+    },
+    "0x21a159bd": {
+      "0xd7e2d44a": 0
+    },
+    "0x22e270ef": {
+      "0xd7e2d44a": 1
+    },
+    "0x2344ad8c": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x24e8ffc5": {
+      "0xd7e2d44a": 1
+    },
+    "0x258b0101": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x291f11d3": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x2a91a3b2": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0x2ad7ec38": {
+      "0xb0b67f6b": 1
+    },
+    "0x2beda44a": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x2bf30efc": {
+      "0xb0b67f6b": 1
+    },
+    "0x2c9435b6": {
+      "0xdfb35a06": 3,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0x2d06662e": {
+      "0xdfb35a06": 5,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0x2d3b4f13": {
+      "0xd7e2d44a": 1
+    },
+    "0x2dec0628": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x2e232a99": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0x2ee67ffc": {
+      "0xd7e2d44a": 1
+    },
+    "0x2f8097e5": {
+      "0xdfb35a06": 10
+    },
+    "0x30240037": {
+      "0xb0117842": 300
+    },
+    "0x306775f6": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x311b5b76": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x342c6fb4": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x344e2600": {
+      "0xd7e2d44a": 0
+    },
+    "0x367de062": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0x36e74621": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x38586be1": {
+      "0xdfb35a06": 10,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0x38aa25df": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x396f1939": {
+      "0xdfb35a06": 0
+    },
+    "0x3c9c3511": {
+      "0xdfb35a06": 40,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0x3f9c09b6": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x40e3c482": {
+      "0xd7e2d44a": 1
+    },
+    "0x40ef866b": {
+      "0xd7e2d44a": 1
+    },
+    "0x422829a1": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x42356b56": {
+      "0xdfb35a06": 1
+    },
+    "0x446b2ffd": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x44a8b066": {
+      "0xd7e2d44a": 0
+    },
+    "0x4585125a": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x489899dc": {
+      "0xd7e2d44a": 0
+    },
+    "0x49128045": {
+      "0xd7e2d44a": 1
+    },
+    "0x4c7fe17c": {
+      "0xd7e2d44a": 0
+    },
+    "0x4c98087b": {
+      "0xb0117842": 80
+    },
+    "0x4d394efd": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x4ffa2a05": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x507f402d": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0x5377ebc6": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1,
+      "0x086f81e5": 0
+    },
+    "0x54e65fba": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x559c7b9f": {
+      "0xd140c7b7": 1,
+      "0xd7e2d44a": 0
+    },
+    "0x5633f9d5": {
+      "0xd7e2d44a": 0,
+      "0xb0117842": 5,
+      "0xcd7c1a35": 5,
+      "0x8ca56a85": 5,
+      "0xc671ce41": 10
+    },
+    "0x57bd498f": {
+      "0xb0117842": 12,
+      "0xd7e2d44a": 0
+    },
+    "0x590ff684": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x5cfd3336": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x5d2bdb2e": {
+      "0xdfb35a06": 10,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0x64356159": {
+      "0xb0117842": 100,
+      "0xd7e2d44a": 0
+    },
+    "0x644970a6": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0x653b53a4": {
+      "0xd7e2d44a": 0
+    },
+    "0x65bbf8fb": {
+      "0xd7e2d44a": 1
+    },
+    "0x661b9048": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x67e45803": {
+      "0xb0117842": 5,
+      "0xd7e2d44a": 0
+    },
+    "0x69bc5388": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x6aa1343f": {
+      "0xb0117842": 200,
+      "0xd7e2d44a": 0
+    },
+    "0x6c7d23b8": {
+      "0xb0117842": 300,
+      "0xd7e2d44a": 0
+    },
+    "0x6cc40f2c": {
+      "0xd7e2d44a": 1
+    },
+    "0x6ce9804c": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0x6d3194f3": {
+      "0xb0117842": 8,
+      "0xd7e2d44a": 0
+    },
+    "0x6d43d8e2": {
+      "0xd7e2d44a": 1
+    },
+    "0x6dd5a792": {
+      "0xd7e2d44a": 1
+    },
+    "0x6fd2d455": {
+      "0xdfb35a06": 10
+    },
+    "0x700874c8": {
+      "0xd7e2d44a": 1,
+      "0xe2f17c38": 99
+    },
+    "0x71368dcf": {
+      "0xdfb35a06": 10,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0x71dd7121": {
+      "0xb0b67f6b": 1
+    },
+    "0x743d4f54": {
+      "0xb0117842": 100
+    },
+    "0x74d97430": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x7572a56f": {
+      "0xdfb35a06": 10
+    },
+    "0x7578f39c": {
+      "0xd7e2d44a": 0
+    },
+    "0x76449cb9": {
+      "0xd7e2d44a": 0
+    },
+    "0x785b097b": {
+      "0xb0117842": 10,
+      "0xd7e2d44a": 0,
+      "0x8553d739": 10
+    },
+    "0x7ade4a3f": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x7bcb8955": {
+      "0xb0117842": 120,
+      "0xd7e2d44a": 0
+    },
+    "0x7c2728f1": {
+      "0xd7e2d44a": 0
+    },
+    "0x7c407083": {
+      "0xce548cf5": -1,
+      "0x5a709045": 5000,
+      "0x006854cf": 15000,
+      "0x81cc2559": 85000,
+      "0x9e5f7b71": 400000,
+      "0x33aff5cf": 1500000,
+      "0x3f3827b5": 100000,
+      "0x8cb0ee3f": -1,
+      "0x89b0cc4e": -1,
+      "0x5eb6df7c": 10000,
+      "0xf8248dc6": 20000,
+      "0x294d4374": 30000,
+      "0x9db6ea77": 50000,
+      "0xbf05c3c8": 450000,
+      "0x937a1270": 5000,
+      "0xdb7e8e1c": 100000,
+      "0x3cff7c31": 5000000,
+      "0x3afc3978": 1000000,
+      "0x153116ce": 4000000,
+      "0x45e7f673": 45000,
+      "0x8d339a67": 500000,
+      "0x5ccc9f66": 1500000,
+      "0x788d0627": 95000,
+      "0xa4373f43": 400000
+    },
+    "0x7d70ae29": {
+      "0xd7e2d44a": 0
+    },
+    "0x7db06b59": {
+      "0xb0b67f6b": 1
+    },
+    "0x7ee6caa1": {
+      "0xb0117842": 12,
+      "0xd7e2d44a": 0
+    },
+    "0x7f0af9fe": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x80718941": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x8328416b": {
+      "0xb0117842": 80
+    },
+    "0x835296dd": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x84443a8f": {
+      "0xdfb35a06": 10
+    },
+    "0x84648fa4": {
+      "0xdfb35a06": 99
+    },
+    "0x849efa14": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x8642d967": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0x86c4f67d": {
+      "0xdfb35a06": 5,
+      "0xd140c7b7": 0
+    },
+    "0x8b6cc709": {
+      "0xd7e2d44a": 0
+    },
+    "0x8c3a2101": {
+      "0xdfb35a06": 10
+    },
+    "0x8c703474": {
+      "0xd7e2d44a": 1
+    },
+    "0x8c89f165": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x8db5310b": {
+      "0xdfb35a06": 10
+    },
+    "0x8df809c7": {
+      "0xd7e2d44a": 1
+    },
+    "0x8f07f1c7": {
+      "0xe2f17c38": 2500,
+      "0xd7e2d44a": 2500
+    },
+    "0x8f9d8cfa": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0x90083d3b": {
+      "0xb0117842": 100,
+      "0xd7e2d44a": 0
+    },
+    "0x92e263e5": {
+      "0xd7e2d44a": -1
+    },
+    "0x9323dac4": {
+      "0xd7e2d44a": 1
+    },
+    "0x95bffb5e": {
+      "0x23c538be": 1
+    },
+    "0x961ede90": {
+      "0xe2f17c38": 2500,
+      "0xd7e2d44a": 2500
+    },
+    "0x96a68870": {
+      "0xb0117842": 5,
+      "0xd7e2d44a": 0
+    },
+    "0x980a7e5e": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x98c9086d": {
+      "0xdfb35a06": 10,
+      "0xd140c7b7": 0
+    },
+    "0x9a004546": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 2
+    },
+    "0x9a821808": {
+      "0xd7e2d44a": 1
+    },
+    "0x9aaa64ac": {
+      "0xd7e2d44a": 0,
+      "0xb0117842": 5
+    },
+    "0x9acf60dc": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0x9ce8d88d": {
+      "0xd7e2d44a": -1
+    },
+    "0xa15e194b": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0xa1de5a95": {
+      "0xdfb35a06": 3,
+      "0xd140c7b7": 0
+    },
+    "0xa3e67035": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0xa63da5f9": {
+      "0xd7e2d44a": 0
+    },
+    "0xa6d437af": {
+      "0xdfb35a06": 2,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0xa73aaf14": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xa8b4c17a": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0xa97b9828": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1,
+      "0x086f81e5": 0
+    },
+    "0xaa685f49": {
+      "0xd7e2d44a": 0
+    },
+    "0xad4c3faf": {
+      "0xc4de1c03": 10,
+      "0x33dc9c19": 0
+    },
+    "0xadae640a": {
+      "0xd7e2d44a": 0
+    },
+    "0xaef4a2d2": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1,
+      "0x086f81e5": 0
+    },
+    "0xaf4b8ec6": {
+      "0xd7e2d44a": 0
+    },
+    "0xaf8c8d6d": {
+      "0xd7e2d44a": 1
+    },
+    "0xafe9dbaa": {
+      "0xdfb35a06": 10
+    },
+    "0xb09043fb": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xb1a3c751": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0xb34b51f9": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xb47dd6d2": {
+      "0xd7e2d44a": 0
+    },
+    "0xb6332257": {
+      "0xd7e2d44a": 1
+    },
+    "0xb6fb86ed": {
+      "0xe2f17c38": 198,
+      "0xd7e2d44a": 198
+    },
+    "0xb705af17": {
+      "0xdfb35a06": 5
+    },
+    "0xb8399391": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xb86e6a13": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xb9118460": {
+      "0xd7e2d44a": 1
+    },
+    "0xb91afaf4": {
+      "0xb0b67f6b": 1
+    },
+    "0xbd76596e": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0xbdbe8182": {
+      "0xd7e2d44a": 0
+    },
+    "0xbefb879f": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xbfd0c5c4": {
+      "0xd140c7b7": 0,
+      "0xd7e2d44a": 3
+    },
+    "0xc16ec68a": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xc1ac4488": {
+      "0xb0b67f6b": 1
+    },
+    "0xc2a7045a": {
+      "0xb0117842": 100
+    },
+    "0xc2af49a0": {
+      "0xd7e2d44a": 0,
+      "0xd140c7b7": -1
+    },
+    "0xc4068de5": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xc63bbf54": {
+      "0xb0b67f6b": 1
+    },
+    "0xc79e8afa": {
+      "0xe2f17c38": 198,
+      "0xd7e2d44a": 198
+    },
+    "0xc7b2d735": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0xc7e59bac": {
+      "0xe2f17c38": 198,
+      "0xd7e2d44a": 198
+    },
+    "0xcbbc1170": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0xcd1039bd": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xd2801c3f": {
+      "0xdfb35a06": 10,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0xd298fd10": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xd36b5c2b": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xd6bb7c59": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0xdbeca8c0": {
+      "0xdfb35a06": 3,
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1
+    },
+    "0xdd0ac33a": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 3
+    },
+    "0xddfaae18": {
+      "0xc4de1c03": 5,
+      "0x33dc9c19": 0
+    },
+    "0xdf5e8555": {
+      "0xd7e2d44a": 0
+    },
+    "0xe03c56ba": {
+      "0xd7e2d44a": 1
+    },
+    "0xe31bb532": {
+      "0xd7e2d44a": 1
+    },
+    "0xe3248cd4": {
+      "0xd7e2d44a": 1
+    },
+    "0xe4679774": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xe60d02f5": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xe7db948f": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": -1,
+      "0x086f81e5": 0
+    },
+    "0xea1ab70f": {
+      "0xb0b67f6b": 1
+    },
+    "0xeb2f2d22": {
+      "0xd7e2d44a": 0,
+      "0xd140c7b7": -1
+    },
+    "0xed5fee9f": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xee36f420": {
+      "0xd7e2d44a": 1
+    },
+    "0xee916660": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    },
+    "0xef98fd0e": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xf0c21b48": {
+      "0xe2f17c38": 2500,
+      "0xd7e2d44a": 2500
+    },
+    "0xf1141769": {
+      "0xd7e2d44a": 0,
+      "0xd140c7b7": -1
+    },
+    "0xf3b3957b": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xf3cd501d": {
+      "0xd7e2d44a": 0
+    },
+    "0xf6267653": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0,
+      "0x086f81e5": 0
+    },
+    "0xf6f998e4": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xf73e3b89": {
+      "0xb0b67f6b": 1
+    },
+    "0xf7680b7a": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xf772480a": {
+      "0xd7e2d44a": 1
+    },
+    "0xf7e34c21": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xf84b15c2": {
+      "0xd7e2d44a": 0,
+      "0xb0117842": 5
+    },
+    "0xfaef2a6a": {
+      "0xe2f17c38": 99,
+      "0xd7e2d44a": 99
+    },
+    "0xfb46c2fd": {
+      "0xd140c7b7": -1,
+      "0xd7e2d44a": 0
+    },
+    "0xfbd6efc8": {
+      "0xd7e2d44a": 0
+    },
+    "0xfdff976a": {
+      "0xc4de1c03": 1,
+      "0x33dc9c19": 0
+    }
+  }
+}

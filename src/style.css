@@ -1,0 +1,1215 @@
+/* ==========================================================================
+   罪城档案 · ViceArchive v2.0 — Apple macOS Sequoia & Apple Wallet Design System
+   Clarity · Deference · Depth · Generous Whitespace · Tabular Precision
+   ========================================================================== */
+:root {
+  --bg: #f5f5f7;
+  --side: #ececef;
+  --toolbar: rgba(245, 245, 247, 0.82);
+  --card: #ffffff;
+  --card-alt: #fafafa;
+  --fill: rgba(118, 118, 128, 0.11);
+  --fill-hover: rgba(118, 118, 128, 0.18);
+  --seg-bg: rgba(118, 118, 128, 0.12);
+  --seg-active: #ffffff;
+  --fg: #1d1d1f;
+  --sub: #6e6e73;
+  --mut: #86868b;
+  --sep: rgba(60, 60, 67, 0.11);
+  --border: rgba(0, 0, 0, 0.065);
+  --blue: #0071e3;
+  --blue-hover: #0077ed;
+  --blue-soft: rgba(0, 113, 227, 0.10);
+  --green: #28cd41;
+  --green-ink: #17852b;
+  --green-soft: rgba(40, 205, 65, 0.13);
+  --orange: #ff9500;
+  --orange-ink: #b86800;
+  --orange-soft: rgba(255, 149, 0, 0.14);
+  --red: #ff3b30;
+  --red-ink: #c92a2a;
+  --red-soft: rgba(255, 59, 48, 0.12);
+  --indigo: #5856d6;
+  --pink: #ff2d55;
+  --teal: #30b0c7;
+  --purple: #af52de;
+  --elev: 0 1px 2px rgba(0, 0, 0, 0.03), 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+  --elev-float: 0 12px 34px rgba(0, 0, 0, 0.10), 0 0 0 0.5px rgba(0, 0, 0, 0.07);
+  --radius: 14px;
+  --radius-sm: 9px;
+}
+
+html.night {
+  --bg: #000000;
+  --side: #141416;
+  --toolbar: rgba(20, 20, 22, 0.82);
+  --card: #1c1c1e;
+  --card-alt: #242426;
+  --fill: rgba(118, 118, 128, 0.24);
+  --fill-hover: rgba(118, 118, 128, 0.34);
+  --seg-bg: rgba(118, 118, 128, 0.26);
+  --seg-active: #636366;
+  --fg: #f5f5f7;
+  --sub: #98989d;
+  --mut: #6e6e73;
+  --sep: rgba(84, 84, 88, 0.48);
+  --border: rgba(255, 255, 255, 0.085);
+  --blue: #0a84ff;
+  --blue-hover: #2997ff;
+  --blue-soft: rgba(10, 132, 255, 0.18);
+  --green: #30d158;
+  --green-ink: #30d158;
+  --green-soft: rgba(48, 209, 88, 0.18);
+  --orange: #ff9f0a;
+  --orange-ink: #ffb340;
+  --orange-soft: rgba(255, 159, 10, 0.18);
+  --red: #ff453a;
+  --red-ink: #ff6961;
+  --red-soft: rgba(255, 69, 58, 0.18);
+  --indigo: #5e5ce6;
+  --pink: #ff375f;
+  --teal: #40c8e0;
+  --purple: #bf5af2;
+  --elev: 0 1px 3px rgba(0, 0, 0, 0.35), 0 0 0 0.5px rgba(255, 255, 255, 0.08);
+  --elev-float: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 0 0.5px rgba(255, 255, 255, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang SC", "Microsoft YaHei UI", "Segoe UI", sans-serif;
+  font-size: 13.5px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 244px 1fr;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(128, 128, 136, 0.28); border-radius: 99px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background: rgba(128, 128, 136, 0.46); border: 2px solid transparent; background-clip: padding-box; }
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  outline: none;
+  font-variant-numeric: tabular-nums;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: var(--radius-sm);
+  transition: background 0.14s ease, color 0.14s ease, transform 0.08s ease, opacity 0.14s ease;
+  white-space: nowrap;
+}
+button:active:not(:disabled) { transform: scale(0.985); }
+button:disabled { opacity: 0.38; cursor: default; }
+
+input[type="text"], input[type="number"], input[type="search"], select, textarea {
+  background: var(--fill);
+  color: var(--fg);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+  border: 1px solid transparent;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+input[type="text"]:focus, input[type="number"]:focus, input[type="search"]:focus, select:focus, textarea:focus {
+  background: var(--card);
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px var(--blue-soft);
+}
+input[type="number"]::-webkit-inner-spin-button { opacity: 0.45; }
+
+select option {
+  background: var(--card);
+  color: var(--fg);
+}
+
+/* ==========================================================================
+   1. macOS Vibrancy Sidebar (#side)
+   ========================================================================== */
+#side {
+  background: var(--side);
+  border-right: 1px solid var(--sep);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 0 12px 12px;
+}
+
+.brand {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 6px 8px 0;
+  -webkit-app-region: drag;
+  flex: none;
+}
+.brand img {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16);
+}
+.brand b {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+.brand small {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 500;
+  color: var(--sub);
+  letter-spacing: 0.04em;
+  margin-top: 1px;
+}
+
+#nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.navcap {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--mut);
+  padding: 14px 10px 4px;
+  letter-spacing: 0.02em;
+}
+.navcap:first-child { padding-top: 4px; }
+
+.navItem {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 6px 9px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--fg);
+  gap: 10px;
+}
+.navItem:hover:not(:disabled):not(.active) {
+  background: rgba(128, 128, 136, 0.10);
+}
+.navItem.active {
+  background: rgba(128, 128, 136, 0.18);
+  font-weight: 620;
+}
+html.night .navItem.active {
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.navSq {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: var(--sq, var(--blue));
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  flex: none;
+  box-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.25), 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+.navSq svg { width: 14px; height: 14px; stroke-width: 2.1; }
+
+.navdot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blue);
+  margin-left: auto;
+  flex: none;
+}
+
+#sidefoot {
+  padding-top: 8px;
+  border-top: 1px solid var(--sep);
+  flex: none;
+}
+#sidefoot button {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 7px 9px;
+  border-radius: 9px;
+  gap: 10px;
+}
+#sidefoot button:hover { background: rgba(128, 128, 136, 0.12); }
+#sidefoot small { display: block; font-size: 11px; color: var(--sub); }
+
+/* ==========================================================================
+   2. Unified macOS Top Toolbar (#bar + #head) & Canvas (#body)
+   ========================================================================== */
+main {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  min-width: 0;
+  background: var(--bg);
+}
+
+#bar {
+  display: none;
+}
+
+#head {
+  height: 54px;
+  padding: 0 14px 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: var(--toolbar);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid var(--sep);
+  -webkit-app-region: drag;
+  flex: none;
+  z-index: 5;
+}
+
+.headLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.headLeft h1 {
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.saveContextPill {
+  -webkit-app-region: no-drag;
+  font-size: 12px;
+  color: var(--sub);
+  background: var(--fill);
+  padding: 4px 10px;
+  border-radius: 99px;
+  max-width: 340px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.saveContextPill:hover { background: var(--fill-hover); color: var(--fg); }
+
+.headRight {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  -webkit-app-region: no-drag;
+}
+
+.statusDot {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--sub);
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: var(--fill);
+}
+.statusDot::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+}
+.statusDot.warn { color: var(--orange-ink); background: var(--orange-soft); }
+.statusDot.warn::before { background: var(--orange); }
+
+.winSep {
+  width: 1px;
+  height: 16px;
+  background: var(--sep);
+  margin: 0 3px;
+}
+
+.winBtn {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  color: var(--sub);
+}
+.winBtn:hover { background: var(--fill-hover); color: var(--fg); }
+.winBtn.closeBtn:hover { background: var(--red); color: #ffffff; }
+
+#body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 26px 36px 60px;
+}
+
+.canvas {
+  max-width: 1020px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ==========================================================================
+   3. Apple Buttons, Pills, Segmented Controls & iOS Switches
+   ========================================================================== */
+.btn {
+  padding: 6px 13px;
+  font-size: 12.5px;
+  font-weight: 550;
+  background: var(--fill);
+  color: var(--fg);
+  border-radius: 8px;
+}
+.btn:hover:not(:disabled) { background: var(--fill-hover); }
+
+.blue {
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 580;
+  background: var(--blue);
+  color: #ffffff;
+  border-radius: 99px;
+}
+.blue:hover:not(:disabled) { background: var(--blue-hover); }
+
+.tinted {
+  padding: 6px 13px;
+  font-size: 12.5px;
+  font-weight: 580;
+  background: var(--blue-soft);
+  color: var(--blue);
+  border-radius: 99px;
+}
+.tinted:hover:not(:disabled) { background: rgba(0, 113, 227, 0.17); }
+
+.red {
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 580;
+  background: var(--red-soft);
+  color: var(--red-ink);
+  border-radius: 99px;
+}
+.red:hover:not(:disabled) { background: var(--red); color: #ffffff; }
+
+.link {
+  padding: 3px 6px;
+  font-size: 12.5px;
+  font-weight: 520;
+  color: var(--blue);
+  background: none;
+}
+.link:hover:not(:disabled) { text-decoration: underline; }
+
+.icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  color: var(--sub);
+}
+.icon:hover:not(:disabled) { background: var(--fill-hover); color: var(--fg); }
+
+/* Apple Segmented Control */
+.segBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.seg {
+  display: inline-flex;
+  background: var(--seg-bg);
+  padding: 3px;
+  border-radius: 10px;
+  gap: 2px;
+}
+.seg button {
+  padding: 5px 15px;
+  font-size: 12.5px;
+  font-weight: 550;
+  color: var(--sub);
+  border-radius: 7.5px;
+}
+.seg button:hover:not(.on) { color: var(--fg); }
+.seg button.on {
+  background: var(--seg-active);
+  color: var(--fg);
+  font-weight: 620;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 0 0 0.5px rgba(0, 0, 0, 0.04);
+}
+html.night .seg button.on { color: #ffffff; }
+
+/* Apple Switch */
+.toggle {
+  width: 42px;
+  height: 24px;
+  border-radius: 99px;
+  background: rgba(120, 120, 128, 0.26);
+  padding: 2px;
+  justify-content: flex-start;
+  flex: none;
+}
+.toggle::after {
+  content: "";
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.24);
+  transition: transform 0.18s cubic-bezier(0.2, 0.85, 0.32, 1.05);
+}
+.toggle.on { background: var(--green); }
+.toggle.on::after { transform: translateX(18px); }
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 560;
+  padding: 2.5px 8.5px;
+  border-radius: 99px;
+  background: var(--fill);
+  color: var(--sub);
+  white-space: nowrap;
+}
+.badge.good { background: var(--green-soft); color: var(--green-ink); }
+.badge.amber { background: var(--orange-soft); color: var(--orange-ink); }
+.badge.bad { background: var(--red-soft); color: var(--red-ink); }
+.badge.blue { background: var(--blue-soft); color: var(--blue); }
+
+/* ==========================================================================
+   4. macOS Inset Grouped Containers (.groupSection + .insetGroup + .insetRow)
+   ========================================================================== */
+.groupSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.groupHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px;
+  gap: 12px;
+}
+.groupHead h3 {
+  font-size: 12.5px;
+  font-weight: 620;
+  color: var(--sub);
+  letter-spacing: 0.01em;
+}
+.groupFoot {
+  font-size: 12px;
+  color: var(--mut);
+  padding: 2px 8px 0;
+  line-height: 1.5;
+}
+
+.insetGroup {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--elev);
+  overflow: hidden;
+}
+
+.insetRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 18px;
+  min-height: 54px;
+  position: relative;
+  text-align: left;
+  width: 100%;
+  white-space: normal;
+}
+button.insetRow {
+  border-radius: 0;
+}
+button.insetRow:hover:not(:disabled) {
+  background: var(--card-alt);
+}
+.insetRow + .insetRow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 18px;
+  right: 0;
+  height: 1px;
+  background: var(--sep);
+}
+.insetRow.withIcon + .insetRow.withIcon::before {
+  left: 58px;
+}
+.insetRow.dirty {
+  background: color-mix(in srgb, var(--blue) 4.5%, var(--card));
+}
+
+.rowLead {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  flex: 1;
+}
+.rowSq {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: var(--sq, var(--blue));
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.rowSq.soft {
+  background: color-mix(in srgb, var(--sq, var(--blue)) 13%, transparent);
+  color: var(--sq, var(--blue));
+}
+
+.rowText {
+  min-width: 0;
+  flex: 1;
+}
+.rowTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.rowTitle b {
+  font-size: 13.8px;
+  font-weight: 580;
+  color: var(--fg);
+}
+.rowText small {
+  display: block;
+  font-size: 12px;
+  color: var(--sub);
+  margin-top: 2px;
+  line-height: 1.45;
+}
+
+.rowCtrl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+/* ==========================================================================
+   5. Apple Overview Bento & Apple Wallet Financial Storage Bar
+   ========================================================================== */
+.heroCard {
+  position: relative;
+  border-radius: 18px;
+  padding: 26px 28px;
+  color: #ffffff;
+  background:
+    linear-gradient(108deg, rgba(12, 18, 34, 0.94) 8%, rgba(24, 30, 56, 0.80) 54%, rgba(36, 22, 48, 0.42) 100%),
+    url(vice_hero.png) center right / cover no-repeat;
+  box-shadow: 0 10px 28px rgba(10, 16, 32, 0.18), inset 0 0 0 0.5px rgba(255, 255, 255, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.heroTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.heroEyebrow {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 214, 170, 0.92);
+}
+.heroCard h2 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-top: 3px;
+  line-height: 1.2;
+}
+.heroSub {
+  font-size: 12.5px;
+  color: rgba(235, 240, 250, 0.82);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.heroGlassBtn {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border: 0.5px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(12px);
+  padding: 6px 12px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 560;
+}
+.heroGlassBtn:hover { background: rgba(255, 255, 255, 0.24); }
+
+.heroMetrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+.heroMetric {
+  text-align: left;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 6px 10px;
+  margin: -6px -10px;
+  border-radius: 10px;
+  color: #ffffff;
+}
+.heroMetric:hover { background: rgba(255, 255, 255, 0.10); }
+.heroMetric b { font-size: 20px; font-weight: 680; letter-spacing: -0.02em; }
+.heroMetric span { font-size: 11.5px; color: rgba(235, 240, 250, 0.75); }
+
+.bento3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.bentoCard {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--elev);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 10px;
+  white-space: normal;
+}
+button.bentoCard:hover { background: var(--card-alt); }
+.bentoCard small { font-size: 12px; color: var(--sub); }
+.bentoCard strong { font-size: 25px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; }
+.bentoMeta { font-size: 11.5px; color: var(--mut); margin-top: auto; }
+
+/* Apple Wallet / macOS Storage Summary Card */
+.walletSummary {
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: var(--elev);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.walletTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.walletAmount {
+  font-size: 34px;
+  font-weight: 720;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  margin-top: 3px;
+}
+.storageTrack {
+  height: 10px;
+  border-radius: 99px;
+  background: var(--fill);
+  overflow: hidden;
+  display: flex;
+  gap: 1.5px;
+}
+.storageSeg {
+  height: 100%;
+  min-width: 3px;
+  transition: width 0.25s ease;
+}
+.storageLegend {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--sub);
+}
+.legendDot {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.legendDot i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.tierDots {
+  display: inline-flex;
+  align-items: center;
+  gap: 3.5px;
+}
+.tierDots i {
+  width: 6.5px;
+  height: 6.5px;
+  border-radius: 50%;
+  background: var(--fill-hover);
+}
+.tierDots i.on { background: var(--green); }
+.tierDots i.frozen { background: var(--red); }
+
+.thinBar {
+  width: 100%;
+  height: 4px;
+  background: var(--fill);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 7px;
+}
+.thinBar > i {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--blue);
+  transition: width 0.2s ease;
+}
+.thinBar.full > i { background: var(--green); }
+.thinBar.capped > i { background: var(--orange); }
+
+.moneyField {
+  display: inline-flex;
+  align-items: center;
+  background: var(--fill);
+  border-radius: 8px;
+  padding-left: 10px;
+  border: 1px solid transparent;
+}
+.moneyField:focus-within {
+  background: var(--card);
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px var(--blue-soft);
+}
+.moneyField span { color: var(--sub); font-weight: 560; font-size: 13px; }
+.moneyField input {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  width: 118px;
+  text-align: right;
+  font-weight: 620;
+  padding: 6px 10px 6px 4px;
+}
+
+/* ==========================================================================
+   6. Search Bar, Filter Pills, Vehicle/Weapon Studio Cards & Teleport Grid
+   ========================================================================== */
+.filterBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--card);
+  box-shadow: var(--elev);
+  border-radius: 10px;
+  padding: 0 11px;
+  flex: 1;
+  min-width: 220px;
+  height: 36px;
+  color: var(--mut);
+}
+.searchBox input {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  flex: 1;
+  padding: 0;
+  height: 100%;
+}
+
+.pillTabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.pillTabs button {
+  padding: 5px 12px;
+  border-radius: 99px;
+  font-size: 12.5px;
+  font-weight: 540;
+  color: var(--sub);
+  background: transparent;
+}
+.pillTabs button:hover:not(.sel) { background: var(--fill); color: var(--fg); }
+.pillTabs button.sel {
+  background: var(--fg);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+  gap: 16px;
+}
+.mediaCard {
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: var(--elev);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+.mediaCard.changed {
+  box-shadow: 0 0 0 2px var(--blue), var(--elev);
+}
+.mediaThumb {
+  height: 156px;
+  background: linear-gradient(145deg, #161b26, #262f42);
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.mediaThumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mediaThumb .thumbFallback { color: rgba(255, 255, 255, 0.45); display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 12px; }
+.mediaTopBadges {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+}
+.frostedTag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: rgba(20, 22, 28, 0.62);
+  color: #ffffff;
+  backdrop-filter: blur(10px);
+  border: 0.5px solid rgba(255, 255, 255, 0.18);
+}
+.frostedTag.activeTag { background: rgba(40, 205, 65, 0.85); color: #ffffff; }
+.plateBadge {
+  font-family: "SF Mono", Consolas, monospace;
+  font-weight: 750;
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  background: #f9f5e3;
+  color: #16294a;
+  border: 1.5px solid #2b4570;
+  border-radius: 5px;
+  padding: 2px 7px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+}
+.mediaBody {
+  padding: 15px 17px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+.mediaTitle { font-size: 15px; font-weight: 650; letter-spacing: -0.01em; }
+.mediaSub { font-size: 12px; color: var(--sub); line-height: 1.45; }
+.modChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.modChip {
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--fill);
+  color: var(--sub);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mediaActions {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--sep);
+}
+.mediaActions button { flex: 1; font-size: 12px; padding: 6px 9px; }
+
+/* Range Slider + Stepper */
+.rangeWrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 140px;
+  height: 5px;
+  border-radius: 99px;
+  background: var(--fill-hover);
+  padding: 0;
+  border: 0;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.30), 0 0 0 0.5px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+.locGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 11px;
+}
+.locTile {
+  background: var(--card);
+  box-shadow: var(--elev);
+  border-radius: 13px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 5px;
+  white-space: normal;
+}
+.locTile:hover {
+  box-shadow: 0 0 0 1.5px var(--blue), var(--elev);
+}
+.locCoords {
+  font-family: "SF Mono", Consolas, monospace;
+  font-size: 11px;
+  color: var(--mut);
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--sub);
+  font-size: 12.5px;
+  padding: 6px 0;
+}
+
+.codeArea {
+  width: 100%;
+  height: min(54vh, 460px);
+  font-family: "SF Mono", Consolas, "Cascadia Mono", monospace;
+  font-size: 12px;
+  line-height: 1.55;
+  padding: 13px;
+  border-radius: 11px;
+  background: var(--fill);
+  color: var(--fg);
+  resize: vertical;
+  user-select: text;
+}
+
+/* ==========================================================================
+   7. macOS Frosted Sheet Modal (#layer), Toast & Busy Overlay
+   ========================================================================== */
+#layer:empty { display: none; }
+#layer {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  background: rgba(0, 0, 0, 0.32);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  animation: fadeIn 0.15s ease;
+}
+.sheet {
+  width: min(520px, 92vw);
+  max-height: 88vh;
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: var(--elev-float);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  animation: sheetIn 0.18s cubic-bezier(0.2, 0.85, 0.32, 1);
+}
+.sheet.wide { width: min(820px, 93vw); }
+.sheetHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--sep);
+}
+.sheetHead h2 { font-size: 16.5px; font-weight: 650; letter-spacing: -0.01em; }
+.sheet .sc {
+  overflow-y: auto;
+  min-height: 0;
+  padding: 14px 2px 6px;
+}
+.sheet p { font-size: 13px; color: var(--sub); line-height: 1.55; }
+.sheet label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--fg);
+  margin: 13px 0 5px;
+}
+.sheet input, .sheet select { width: 100%; }
+.sheet footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  padding-top: 14px;
+  margin-top: 8px;
+  border-top: 1px solid var(--sep);
+}
+.sheet footer button { padding: 7px 16px; }
+
+.summaryBox {
+  border-radius: 11px;
+  background: var(--fill);
+  padding: 11px 14px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--sub);
+  margin-top: 10px;
+}
+
+.emptyState {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--elev);
+  padding: 44px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  color: var(--sub);
+}
+.emptyState h3 { font-size: 15.5px; font-weight: 630; color: var(--fg); margin-top: 4px; }
+.emptyState p { font-size: 12.5px; max-width: 420px; }
+
+#toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50%, 10px);
+  padding: 10px 18px;
+  border-radius: 99px;
+  background: rgba(28, 28, 30, 0.90);
+  backdrop-filter: blur(16px);
+  color: #ffffff;
+  font-size: 12.8px;
+  font-weight: 530;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.24), inset 0 0 0 0.5px rgba(255, 255, 255, 0.16);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  z-index: 40;
+  max-width: 680px;
+}
+html.night #toast { background: rgba(44, 44, 46, 0.94); }
+#toast.open { opacity: 1; transform: translate(-50%, 0); }
+
+#wait {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  z-index: 35;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 580;
+}
+#wait[hidden] { display: none !important; }
+#wait i {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.32);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+}
+
+.ell { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.grow { flex: 1; min-width: 0; }
+.muted { color: var(--sub); }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sheetIn { from { opacity: 0.3; transform: scale(0.97) translateY(6px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 1100px) {
+  .bento3 { grid-template-columns: 1fr; }
+  .heroMetrics { grid-template-columns: repeat(2, 1fr); }
+  #body { padding: 20px; }
+}
