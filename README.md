@@ -1,21 +1,29 @@
 # 罪城档案 · ViceArchive
 
-[**下载 2.0.0 Windows x64 便携版**](https://github.com/SoDelicious114/ViceArchive/releases/download/v2.0.0/ViceArchive-2.0.0-Windows-x64.zip)　·　[版本说明与校验值](https://github.com/SoDelicious114/ViceArchive/releases/tag/v2.0.0)　·　[使用手册](readme.txt)
+[**下载 2.1.0 Windows x64 便携版**](https://github.com/SoDelicious114/ViceArchive/releases/download/v2.1.0/ViceArchive-2.1.0-Windows-x64.zip)　·　[版本说明与校验值](https://github.com/SoDelicious114/ViceArchive/releases/tag/v2.1.0)　·　[使用手册](readme.txt)
 
 GTA 6 本地中文桌面存档修改与备份还原工具，适用于 Windows x64。采用 Apple macOS Sequoia 与 Apple Wallet 浅色/深色双外观设计体系，支持在写入前检查更改清单、创建独立外部快照备份、完成原生密码学重签名与三道有符号 JOAAT 校验和更新，并在落盘后自动执行磁盘解密回读核验。
 
 ## 下载与使用
 
-在仓库的 **Releases** 打开 **v2.0.0**，下载 **ViceArchive-2.0.0-Windows-x64.zip**。完整解压后运行 `罪城档案.exe`（需本机具备 Windows x64 与 Python 3.10+ 标准运行环境，零第三方 pip 依赖），保留同目录的运行库、`resources` 和 `locales`。程序未做代码签名。
+在仓库的 **Releases** 打开 **v2.1.0**，下载 **ViceArchive-2.1.0-Windows-x64.zip**。完整解压后运行 `罪城档案.exe`（需本机具备 Windows x64 与 Python 3.10+ 标准运行环境，零第三方 pip 依赖），保留同目录的运行库、`resources` 和 `locales`。程序未做代码签名；`.vau` 为软件内置验签使用的应用热更新包，无需手动打开。
 
 1. 编辑前请先退出游戏（顶栏状态灯显示绿色「可安全读写」），建议先独立备份原始存档目录。
 2. 启动时自动只读检索全部 `SARC*` 故事存档槽位、识别故事总完成度 `%` 并核验三道校验和（自动隔离保护系统配置档）；若未自动命中你的安装目录，可点击右上角「选择目录…」定位存档文件夹（可通过环境变量 `GTA6_EXE` 与 `GTA6_VODKA_DIR` 指定自定义主程序与运行层路径）。
 3. 在各功能页完成调整后，按 **Ctrl + S**（或点右上角「保存更改」）核对修改明细，确认后点「立即备份并写入存档」。
 4. 所有自动快照与手动备份均隔离保存在外部备份库（默认 `%LOCALAPPDATA%\ViceArchive\Backups`，绝不写入游戏 `SARC*` 槽位内部），可随时在「备份与还原」页面一键无损恢复。
 
-[详细使用说明](readme.txt) 包含五大金融账户分阶扩容、载具改装 CRC、武器原厂配件树及安全准则。
+[详细使用说明](readme.txt) 包含五大金融账户分阶扩容、载具改装 CRC、武器原厂配件树、软件内更新及安全准则。
 
-## 能做什么（v2.0 全量数据域）
+## 在软件里更新（2.1.0 新增）
+
+从 **2.1.0** 开始，打开左下角 **设置与软件更新 → 检查更新**，阅读新版本说明，点击 **下载并校验 → 立即重启** 即可完成升级。检查更新无需登录 GitHub，也不需要预先加载存档，且仅在手动点击检查时通过白名单隔离会话访问本仓库 GitHub 发布页。
+
+- **正在使用 2.0.0 初版**：请先完整解压一次 **2.1.0** 便携包并运行新版程序（2.0.0 未内置签名更新启动器）。
+- **双重加密摘要与 Ed25519 验签**：同一 Electron 运行库下只需下载约 1.2 MiB 的 `.vau` 签名应用更新包，软件会同时核对 GitHub 返回的 `sha256` 摘要与内置公钥（`src/release-key.json`）对应的 Ed25519 数字签名。
+- **试启动保护与一键回退**：热更新版本按程序路径独立保存在 `%LOCALAPPDATA%\ViceArchive\versions`，首次试运行确认前端正常就绪后才正式启用；若启动失败将自动回退上一稳定版，也可随时在设置中点击「恢复随附版本」切回便携包内置版本。
+
+## 能做什么
 
 | 页面 | 主要功能 |
 | --- | --- |
@@ -32,7 +40,7 @@ GTA 6 本地中文桌面存档修改与备份还原工具，适用于 Windows x6
 
 ## 数据与隐私安全
 
-所有存档解密、编辑、重签名与备份均 100% 在本机离线完成（前端启用严格 `default-src 'none'` CSP 沙箱并拦截一切外部网络请求）。请勿在公开反馈或 Issue 中上传个人存档文件、备份或包含本机账号 ID 的未打码路径。
+所有存档解密、编辑、重签名与备份均 100% 在本机离线完成（主渲染窗口启用严格 `default-src 'none'` CSP 沙箱并拦截一切外部请求；仅在手动点击「检查更新」时由主进程独立无缓存分区访问本仓库 GitHub Releases）。请勿在公开反馈或 Issue 中上传个人存档文件、备份或包含本机账号 ID 的未打码路径。
 
 这是非官方本地学习与研究工具，与 Rockstar Games 和 Take-Two Interactive 无从属关系。游戏名称及相关素材权利归各自权利人所有。
 
@@ -45,8 +53,8 @@ python setup.py "electron-v43.3.0-win32-x64.zip"
 python package.py
 ```
 
-构建产物位于 `dist/罪城档案-2.0.0/`。在已展开运行库的目录下可执行 `runtime\electron.exe src` 直接调试源码，或运行 `python src\backend\gta6_engine.py --selftest` 在临时隔离副本上执行全链路无损自检。
+构建产物位于 `dist/罪城档案-2.1.0/`。签名更新机制单测可使用 Node.js 22+ 运行 `node --test tests/update.cjs`（无需本机安装游戏或存档）。[维护者发版流程](PUBLISHING.md) 说明了 `.vau` 签名更新包格式、DPAPI 密钥保护与发布顺序。
 
 ## 致谢
 
-架构与安全交互规范传承自 [HunterArchive（猎人档案）](https://github.com/SoDelicious114/HunterArchive)。桌面运行时采用 [Electron](https://github.com/electron/electron)，矢量图标来自 [Lucide](https://lucide.dev/)（见 [随附许可](src/LUCIDE-LICENSE.txt)）。
+架构、应用内 Ed25519 签名更新机制与安全交互规范传承自 [HunterArchive（猎人档案）](https://github.com/SoDelicious114/HunterArchive)。桌面运行时采用 [Electron](https://github.com/electron/electron)，矢量图标来自 [Lucide](https://lucide.dev/)（见 [随附许可](src/LUCIDE-LICENSE.txt)）。

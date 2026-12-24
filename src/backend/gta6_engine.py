@@ -39,13 +39,19 @@ def _discover_local_install() -> tuple[Path, Path, Path]:
 
     # 1. 隔离备份目录：优先复用父级已有的「存档备份」目录，否则落入 %LOCALAPPDATA%\ViceArchive\Backups
     backup_dir: Path | None = Path(env_bak) if env_bak else None
+    exe_seed_str = os.environ.get("VICEARCHIVE_EXE_DIR", "").strip()
+    seeds = [Path(exe_seed_str)] if (exe_seed_str and Path(exe_seed_str).is_dir()) else []
+    seeds.append(ENGINE_DIR)
     if backup_dir is None:
-        cur = ENGINE_DIR
-        for _ in range(6):
-            cur = cur.parent
-            cand = cur / "存档备份"
-            if cand.is_dir():
-                backup_dir = cand
+        for sd in seeds:
+            cur = sd
+            for _ in range(6):
+                cur = cur.parent
+                cand = cur / "存档备份"
+                if cand.is_dir():
+                    backup_dir = cand
+                    break
+            if backup_dir is not None:
                 break
     if backup_dir is None:
         local_app = os.environ.get("LOCALAPPDATA") or str(Path.home() / "AppData" / "Local")

@@ -4,15 +4,26 @@ const path = require('node:path');
 const fs = require('node:fs');
 const { spawn } = require('node:child_process');
 const readline = require('node:readline');
+const { controller, home } = require('./update.cjs');
+
+function ancestorRoots() {
+  const roots = [];
+  for (const seed of [path.dirname(process.execPath), __dirname]) {
+    let cur = seed;
+    for (let i = 0; i < 6; i++) {
+      const p = path.dirname(cur);
+      if (!p || p === cur) break;
+      cur = p;
+      if (!roots.includes(cur)) roots.push(cur);
+    }
+  }
+  return roots;
+}
 
 const BACKUP_ROOT = (() => {
   if (process.env.VICEARCHIVE_BACKUP_DIR) return path.resolve(process.env.VICEARCHIVE_BACKUP_DIR);
-  let cur = __dirname;
-  for (let i = 0; i < 6; i++) {
-    const p = path.dirname(cur);
-    if (!p || p === cur) break;
-    cur = p;
-    const cand = path.join(cur, '存档备份');
+  for (const anc of ancestorRoots()) {
+    const cand = path.join(anc, '存档备份');
     if (fs.existsSync(cand)) return cand;
   }
   const baseLocal = process.env.LOCALAPPDATA || app.getPath('appData');
@@ -25,12 +36,8 @@ function resolvePythonExe() {
     path.join(path.dirname(process.execPath), 'python', 'python.exe'),
   ].filter(Boolean);
 
-  let cur = __dirname;
-  for (let i = 0; i < 6; i++) {
-    const p = path.dirname(cur);
-    if (!p || p === cur) break;
-    cur = p;
-    candidates.push(path.join(cur, 'tools', 'py312', 'python.exe'));
+  for (const anc of ancestorRoots()) {
+    candidates.push(path.join(anc, 'tools', 'py312', 'python.exe'));
   }
 
   const localApp = process.env.LOCALAPPDATA || '';
@@ -62,7 +69,13 @@ class PythonEngineBridge {
       cwd: __dirname,
       stdio: ['pipe', 'pipe', 'pipe'],
       windowsHide: true,
-      env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1' },
+      env: {
+        ...process.env,
+        PYTHONIOENCODING: 'utf-8',
+        PYTHONUTF8: '1',
+        VICEARCHIVE_BACKUP_DIR: BACKUP_ROOT,
+        VICEARCHIVE_EXE_DIR: path.dirname(process.execPath),
+      },
     });
 
     this.rl = readline.createInterface({ input: this.proc.stdout, crlfDelay: Infinity });
@@ -119,8 +132,9 @@ class PythonEngineBridge {
   }
 }
 
-module.exports = function start({ version, failed }) {
+module.exports = function start({ version, base = version, cache = null, ready = () => {}, failed = () => {} }) {
   const bridge = new PythonEngineBridge();
+  const updater = cache ? controller(version, cache) : null;
   let win = null;
   let currentSaveDir = '';
   let closing = false;
@@ -238,6 +252,37 @@ module.exports = function start({ version, failed }) {
       if (res.canceled || !res.filePaths.length) return null;
       return await bridge.request('importJsav', res.filePaths[0]);
     }
+    if (action === 'updateInfo') {
+      return { current: version, base, prepared: updater ? updater.prepared() : null };
+    }
+    if (action === 'updateCheck') {
+      if (!updater) throw new Error('当前环境未启用自动更新存储。');
+      return await updater.checkRelease();
+    }
+    if (action === 'updateWeb') {
+      await shell.openExternal(home);
+      return true;
+    }
+    if (['updateDownload', 'updateRestart', 'updateReset'].includes(action)) {
+      if (!updater || !cache) throw new Error('当前环境未启用自动更新存储。');
+      if (dirty) throw new Error('请先保存或撤销当前存档更改，再执行软件更新或切换版本。');
+      if (action === 'updateDownload') {
+        return await updater.prepare(value, (n) => win?.webContents.send('updateProgress', n));
+      }
+      if (action === 'updateReset') {
+        if (version === base) throw new Error('当前已经是便携包随附版本。');
+        cache.reset();
+      } else if (!updater.prepared()) {
+        throw new Error('请先下载并校验新版本更新包。');
+      }
+      closing = true;
+      bridge.shutdown();
+      setImmediate(() => {
+        app.relaunch();
+        app.quit();
+      });
+      return true;
+    }
     throw new Error('未知桌面请求: ' + action);
   }
 
@@ -266,6 +311,14 @@ module.exports = function start({ version, failed }) {
 
   ipcMain.on('window', (ev, cmd) => {
     if (!win || ev.sender !== win.webContents) return;
+    if (cmd === 'updatedReady') {
+      ready();
+      return;
+    }
+    if (cmd === 'updateCancel') {
+      updater?.cancel();
+      return;
+    }
     if (cmd === 'min') win.minimize();
     else if (cmd === 'max') win.isMaximized() ? win.unmaximize() : win.maximize();
     else if (cmd === 'dirty') dirty = true;
@@ -304,6 +357,8 @@ module.exports = function start({ version, failed }) {
       },
     });
 
+    win.webContents.on('render-process-gone', () => failed());
+    win.webContents.on('preload-error', () => failed());
     win.setMenu(null);
     win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
     win.webContents.on('will-navigate', (ev) => ev.preventDefault());

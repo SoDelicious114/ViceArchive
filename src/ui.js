@@ -67,7 +67,9 @@ const ACCT_STYLE = {
 
 const SAFE_SLOT_HARD_CAP = 25000000;
 
-let appVer = '2.0.0';
+let appVer = '2.1.0';
+let versionInfo = { current: '2.1.0', base: '2.1.0', prepared: null };
+let updateOffer = null;
 let backupRootPath = '独立外部备份目录';
 let dict = null;
 let scanData = { groups: [], total: 0, game: 'unknown', defaultHint: '' };
@@ -190,8 +192,8 @@ function shell() {
   $('#sidefoot').innerHTML =
     '<button data-a="settings">' +
     navSq('Settings2', '#8e8e93') +
-    '<div class="grow ell"><b style="font-size:12.8px;font-weight:580">设置与引擎状态</b><small class="ell">' + subText + '</small></div>' +
-    ico('ChevronRight', 15) +
+    '<div class="grow ell"><b style="font-size:12.8px;font-weight:580">设置与软件更新</b><small class="ell">' + subText + '</small></div>' +
+    (versionInfo?.prepared ? '<span class="badge blue">待重启</span>' : ico('ChevronRight', 15)) +
     '</button>';
 
   const isWarn = (db?.game || scanData.game) === 'running';
@@ -2078,17 +2080,170 @@ function openReviewModal() {
 }
 
 function openSettingsModal() {
+  const curV = versionInfo?.current || appVer;
+  const baseV = versionInfo?.base || curV;
+  const prepV = versionInfo?.prepared;
+  const canRollback = curV !== baseV;
+
   modal(
-    '设置与密码学引擎状态',
-    '<div class="insetGroup">' +
-      '<div class="insetRow"><div class="rowText"><div class="rowTitle"><b>软件版本</b></div><small>罪城档案 · ViceArchive v' + esc(appVer) + '</small></div><span class="badge blue">Apple Design v2.0</span></div>' +
+    '设置与软件更新',
+    '<section class="groupSection" style="margin-bottom:16px">' +
+      '<div class="groupHead"><h3>软件更新（GitHub 正式版签名通道）</h3></div>' +
+      '<div class="insetGroup">' +
+      '<div class="insetRow withIcon">' +
+      '<div class="rowLead">' +
+      rowSq('ArrowUp', '#0071e3') +
+      '<div class="rowText">' +
+      '<div class="rowTitle"><b>罪城档案 · ViceArchive v' + esc(curV) + '</b>' +
+      (prepV ? '<span class="badge good">v' + esc(prepV) + ' 已就绪</span>' : '<span class="badge blue">Apple Design</span>') +
+      '</div>' +
+      '<small>' +
+      (prepV
+        ? '新版本 v' + esc(prepV) + ' 已通过 SHA-256 与 Ed25519 签名校验，重启后即可启用'
+        : canRollback
+        ? '当前运行热更新版本（便携包随附基座版本为 v' + esc(baseV) + '）'
+        : '仅在手动点击「检查更新」时访问 GitHub Releases 并验证 Ed25519 数字签名') +
+      '</small>' +
+      '</div>' +
+      '</div>' +
+      '<div class="rowCtrl">' +
+      (canRollback ? btn('updateBack', '恢复随附版本', 'RotateCcw', 'btn') : '') +
+      btn('updateCheck', prepV ? '重启生效' : '检查更新', prepV ? 'Check' : 'RefreshCw', 'blue') +
+      '</div>' +
+      '</div>' +
+      '</div>' +
+      '</section>' +
+      '<section class="groupSection">' +
+      '<div class="groupHead"><h3>原生密码学引擎与隔离备份状态</h3></div>' +
+      '<div class="insetGroup">' +
       '<div class="insetRow"><div class="rowText"><div class="rowTitle"><b>原生加解密与签名管线</b></div><small>17 轮 TFIT 白盒密码 + Zlib + 三道有符号 JOAAT + 车辆 RVA 0x007e0400 CRC</small></div><span class="badge good">已就绪</span></div>' +
       '<div class="insetRow"><div class="rowText"><div class="rowTitle"><b>官方数据字典规模</b></div><small>327 款载具 · 27,400 项改装件 · 308 棵武器原厂配件树 · 10,264 件服饰 · 1,458 款刺青 · 145 个章节任务</small></div></div>' +
       '<div class="insetRow"><div class="rowText"><div class="rowTitle"><b>隔离备份金库</b></div><small>' + esc(backupRootPath) + '</small></div>' +
       '<div class="rowCtrl">' + btn('openFolder:backup', '打开目录', 'FolderOpen', 'btn') + '</div></div>' +
-      '</div>',
-    btn('dismiss', '完成', '', 'blue')
+      '</div>' +
+      '</section>',
+    btn('updateWeb', 'GitHub 发布页', 'ArrowUpRight', 'link') + '<div class="grow"></div>' + btn('dismiss', '完成', '', 'blue')
   );
+}
+
+function updateSheet(msg = '', loading = false) {
+  const x = updateOffer;
+  const v = versionInfo || { current: appVer, base: appVer, prepared: null };
+  const done = v.prepared;
+  const title = done
+    ? '新版本 v' + done + ' 已就绪，重启后生效'
+    : loading
+    ? '正在下载并校验签名更新包'
+    : msg
+    ? '暂时无法完成更新'
+    : x?.available
+    ? '发现新版本 v' + x.version
+    : '当前已是最新正式版';
+
+  const headIcon = done || (!msg && !x?.available) ? 'CircleCheck' : 'ArrowUp';
+  const headColor = done ? '#28cd41' : msg ? '#ff9500' : '#0071e3';
+  const head =
+    '<div class="updateCardHead">' +
+    rowSq(headIcon, headColor) +
+    '<div><b>' + esc(title) + '</b><small>罪城档案 v' + esc(v.current) + (x?.available ? ' → v' + esc(x.version) : '') + '</small></div>' +
+    '</div>';
+
+  let body = msg ? '<p style="color:var(--orange-ink);margin-bottom:8px">' + esc(msg) + '</p>' : '';
+  if (msg && x?.available) {
+    body += '<p>可点击「重新检查」重试，或点击左下角「发布页」在浏览器下载完整便携包。</p>';
+  }
+  if (loading) {
+    body +=
+      '<progress id="releaseProgress" class="appleProgress" max="100" value="0"></progress>' +
+      '<p id="releaseStatus">正在连接 GitHub Releases…</p>';
+  } else if (done) {
+    body += '<p>已完整校验 v' + esc(done) + ' 的 GitHub SHA-256 摘要与内置公钥对应的 Ed25519 数字签名。可以立即重启启用新版，或稍后下次启动时自动生效。</p>';
+  } else if (x?.available && !msg) {
+    const cleanNotes = String(x.notes || '')
+      .replace(/^#+\s*/gm, '')
+      .replace(/\*\*/g, '')
+      .replace(/`/g, '')
+      .trim();
+    body +=
+      (cleanNotes ? '<div class="updateNotesBox">' + esc(cleanNotes) + '</div>' : '') +
+      (x.ready
+        ? '<p>签名应用更新包约 ' + (x.size / 1048576).toFixed(2) + ' MiB。下载后会自动校验 Ed25519 签名与全部文件，确认重启前可继续安全编辑当前存档。</p>'
+        : '<p>此版本涉及底层运行库升级，需下载完整便携压缩包，请点击左下角「发布页」获取。</p>');
+  } else if (!msg) {
+    body += '<p>当前运行的 v' + esc(v.current) + ' 已是 GitHub 上的最新正式版。检查更新仅通过只读隔离会话访问本项目发布页。</p>';
+  }
+
+  let foot = loading
+    ? btn('updateCancel', '取消下载', '', 'btn')
+    : btn('settings', '返回设置', '', 'btn') + btn('updateWeb', '发布页', 'ArrowUpRight', 'link') + '<div class="grow"></div>';
+  if (!loading) {
+    if (done) foot += btn('updateRestart', '立即重启', 'Check', 'blue');
+    else if (x?.available && x.ready && !msg) foot += btn('updateDownload', '下载并校验', 'ArrowDown', 'blue');
+    else if (msg) foot += btn('updateCheck', '重新检查', 'RefreshCw', 'blue');
+    else foot += btn('dismiss', '完成', '', 'blue');
+  }
+  modal('软件更新', head + body, foot);
+}
+
+async function handleUpdateAction(key) {
+  if (key === 'updateCancel') {
+    api.window('updateCancel');
+    return;
+  }
+  if (key === 'updateWeb') {
+    await request('updateWeb', null, '正在打开 GitHub 发布页…');
+    return;
+  }
+  if (key === 'updateBack') {
+    modal(
+      '恢复随附基座版本？',
+      '<p>重启后将切回完整便携包内置的随附版本 <b>v' + esc(versionInfo?.base || appVer) + '</b>，你的所有游戏存档与外部快照备份均保持完好不变。</p>',
+      btn('settings', '返回设置', '', 'btn') + btn('updateReset', '恢复并立即重启', 'RotateCcw', 'blue')
+    );
+    return;
+  }
+  if (['updateDownload', 'updateRestart', 'updateReset'].includes(key) && pending.size) {
+    throw new Error('当前有未保存的存档更改，请先保存或撤销后再更新软件。');
+  }
+  try {
+    if (key === 'updateCheck') {
+      updateOffer = null;
+      if (!versionInfo?.prepared) {
+        updateOffer = await request('updateCheck', null, '正在检查 GitHub 最新正式版…');
+      }
+      updateSheet();
+      return;
+    }
+    if (key === 'updateDownload') {
+      const target = updateOffer?.version;
+      updateSheet('', true);
+      busy = true;
+      try {
+        const r = await api.call('updateDownload', target);
+        if (r?.error) throw new Error(r.error);
+        versionInfo.prepared = r.value;
+        shell();
+      } finally {
+        busy = false;
+      }
+      updateSheet();
+      return;
+    }
+    if (key === 'updateRestart' || key === 'updateReset') {
+      await request(key, null, '正在重启罪城档案…');
+    }
+  } catch (e) {
+    updateSheet(e.message || '请稍后重试。');
+  }
+}
+
+function receiveUpdateProgress(n) {
+  const bar = $('#releaseProgress');
+  if (bar) {
+    bar.value = n;
+    const st = $('#releaseStatus');
+    if (st) st.textContent = n >= 99 ? '正在校验 Ed25519 数字签名与文件完整性…' : '已下载 ' + n + '%';
+  }
 }
 
 // ===========================================================================
@@ -2116,6 +2271,10 @@ async function route(act) {
   }
   if (key === 'settings') {
     openSettingsModal();
+    return;
+  }
+  if (['updateCheck', 'updateDownload', 'updateRestart', 'updateBack', 'updateReset', 'updateWeb', 'updateCancel'].includes(key)) {
+    await handleUpdateAction(key);
     return;
   }
   if (key === 'go') {
@@ -3164,9 +3323,10 @@ async function route(act) {
 // 全局事件绑定
 // ===========================================================================
 document.addEventListener('click', (ev) => {
-  if (busy) return;
   const b = ev.target.closest('button[data-a]');
-  if (b && !b.disabled) route(b.dataset.a).catch((e) => toast(e.message));
+  if (!b || b.disabled) return;
+  if (busy && b.dataset.a !== 'updateCancel') return;
+  route(b.dataset.a).catch((e) => toast(e.message));
 });
 
 document.addEventListener('input', (ev) => {
@@ -3399,12 +3559,19 @@ window.addEventListener('focus', async () => {
   }
 });
 
+api.progress?.(receiveUpdateProgress);
+
 async function startup() {
   shell();
   try {
+    const uinfo = await api.call('updateInfo');
+    if (uinfo?.value) {
+      versionInfo = uinfo.value;
+      appVer = versionInfo.current || appVer;
+    }
     const res = await request('init', null, '正在映射 GTA 6 密码学表并扫描本机存档…');
     if (!res) return;
-    appVer = res.version || '2.0.0';
+    appVer = res.version || appVer;
     backupRootPath = res.backupRoot || backupRootPath;
     dict = res.dict;
     scanData = res.scan;
@@ -3419,6 +3586,7 @@ async function startup() {
       view = 'saves';
     }
     draw();
+    api.window('updatedReady');
   } catch (e) {
     draw();
     toast(e.message);
